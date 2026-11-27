@@ -1,0 +1,222 @@
+{
+  "audit": {
+    "sha256": {
+      "requests.jsonl": "748ccd448752c122631f8e69365629d54716e7350c14355624bca691ec0be24f",
+      "labels.jsonl": "de321a2c143cc534a9738dcf718b7dfd1b750dfea059182bb2b54d4f2e195b0e"
+    },
+    "release_annotated_rows": 463,
+    "eligible_decisions": 343,
+    "eligible_dialogues": 109,
+    "coverage": 0.7408207343412527,
+    "excluded_by_act_combination": {
+      "agent_function_calling; agent_inform_user; agent_seek_information": 27,
+      "agent_function_calling; agent_other": 1,
+      "agent_inform_user; agent_seek_information": 5,
+      "agent_inform_user": 27,
+      "agent_function_calling; agent_reject_request": 9,
+      "agent_reject_request": 20,
+      "agent_other": 24,
+      "agent_function_calling; agent_seek_information": 4,
+      "agent_reject_request; agent_seek_information": 3
+    },
+    "alignment": {
+      "call_first_then_inform_reference_alias_verified_and_suffix_removed": 272,
+      "ask_only_no_current_tool_suffix": 71
+    },
+    "strict_single_tag_ask": 71,
+    "strict_single_tag_call": 0
+  },
+  "test_folds": [
+    {
+      "fold": 0,
+      "dialogues": 22,
+      "rows": 80,
+      "asks": 10
+    },
+    {
+      "fold": 1,
+      "dialogues": 22,
+      "rows": 67,
+      "asks": 15
+    },
+    {
+      "fold": 2,
+      "dialogues": 22,
+      "rows": 62,
+      "asks": 11
+    },
+    {
+      "fold": 3,
+      "dialogues": 22,
+      "rows": 63,
+      "asks": 18
+    },
+    {
+      "fold": 4,
+      "dialogues": 21,
+      "rows": 71,
+      "asks": 17
+    }
+  ],
+  "thresholds_by_outer_fold": {
+    "1.0": [
+      0.46,
+      0.54,
+      0.72,
+      0.23,
+      0.79
+    ],
+    "4.0": [
+      0.23,
+      0.03,
+      0.05,
+      0.19,
+      0.09
+    ]
+  },
+  "label_probability_brier": {
+    "training_prevalence": 0.16605351386930547,
+    "text": 0.15038321362840382
+  },
+  "comparisons": [
+    {
+      "missed_ask_penalty": 1.0,
+      "model": "always_call",
+      "ask_rate": 0.0,
+      "agreement": 0.793002915451895,
+      "ask_recall": 0.0,
+      "call_recall": 1.0,
+      "balanced_accuracy": 0.5,
+      "missed_reference_asks": 71,
+      "extra_reference_asks": 0,
+      "mean_label_mismatch_penalty": 0.20699708454810495
+    },
+    {
+      "missed_ask_penalty": 1.0,
+      "model": "always_ask",
+      "ask_rate": 1.0,
+      "agreement": 0.20699708454810495,
+      "ask_recall": 1.0,
+      "call_recall": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_reference_asks": 0,
+      "extra_reference_asks": 272,
+      "mean_label_mismatch_penalty": 0.793002915451895
+    },
+    {
+      "missed_ask_penalty": 1.0,
+      "model": "train_prevalence",
+      "ask_rate": 0.0,
+      "agreement": 0.793002915451895,
+      "ask_recall": 0.0,
+      "call_recall": 1.0,
+      "balanced_accuracy": 0.5,
+      "missed_reference_asks": 71,
+      "extra_reference_asks": 0,
+      "mean_label_mismatch_penalty": 0.20699708454810495
+    },
+    {
+      "missed_ask_penalty": 1.0,
+      "model": "text_probability_cost_cutoff",
+      "ask_rate": 0.13119533527696792,
+      "agreement": 0.8017492711370262,
+      "ask_recall": 0.3380281690140845,
+      "call_recall": 0.9227941176470589,
+      "balanced_accuracy": 0.6304111433305717,
+      "missed_reference_asks": 47,
+      "extra_reference_asks": 21,
+      "mean_label_mismatch_penalty": 0.19825072886297376
+    },
+    {
+      "missed_ask_penalty": 1.0,
+      "model": "text_nested_threshold",
+      "ask_rate": 0.12536443148688048,
+      "agreement": 0.8017492711370262,
+      "ask_recall": 0.323943661971831,
+      "call_recall": 0.9264705882352942,
+      "balanced_accuracy": 0.6252071251035626,
+      "missed_reference_asks": 48,
+      "extra_reference_asks": 20,
+      "mean_label_mismatch_penalty": 0.19825072886297376
+    },
+    {
+      "missed_ask_penalty": 4.0,
+      "model": "always_call",
+      "ask_rate": 0.0,
+      "agreement": 0.793002915451895,
+      "ask_recall": 0.0,
+      "call_recall": 1.0,
+      "balanced_accuracy": 0.5,
+      "missed_reference_asks": 71,
+      "extra_reference_asks": 0,
+      "mean_label_mismatch_penalty": 0.8279883381924198
+    },
+    {
+      "missed_ask_penalty": 4.0,
+      "model": "always_ask",
+      "ask_rate": 1.0,
+      "agreement": 0.20699708454810495,
+      "ask_recall": 1.0,
+      "call_recall": 0.0,
+      "balanced_accuracy": 0.5,
+      "missed_reference_asks": 0,
+      "extra_reference_asks": 272,
+      "mean_label_mismatch_penalty": 0.793002915451895
+    },
+    {
+      "missed_ask_penalty": 4.0,
+      "model": "train_prevalence",
+      "ask_rate": 0.8163265306122449,
+      "agreement": 0.2857142857142857,
+      "ask_recall": 0.7464788732394366,
+      "call_recall": 0.16544117647058823,
+      "balanced_accuracy": 0.4559600248550124,
+      "missed_reference_asks": 18,
+      "extra_reference_asks": 227,
+      "mean_label_mismatch_penalty": 0.8717201166180758
+    },
+    {
+      "missed_ask_penalty": 4.0,
+      "model": "text_probability_cost_cutoff",
+      "ask_rate": 0.25072886297376096,
+      "agreement": 0.7696793002915452,
+      "ask_recall": 0.5492957746478874,
+      "call_recall": 0.8272058823529411,
+      "balanced_accuracy": 0.6882508285004143,
+      "missed_reference_asks": 32,
+      "extra_reference_asks": 47,
+      "mean_label_mismatch_penalty": 0.5102040816326531
+    },
+    {
+      "missed_ask_penalty": 4.0,
+      "model": "text_nested_threshold",
+      "ask_rate": 0.3469387755102041,
+      "agreement": 0.7142857142857143,
+      "ask_recall": 0.647887323943662,
+      "call_recall": 0.7316176470588235,
+      "balanced_accuracy": 0.6897524855012427,
+      "missed_reference_asks": 25,
+      "extra_reference_asks": 73,
+      "mean_label_mismatch_penalty": 0.5043731778425656
+    }
+  ],
+  "equal_penalty_text_threshold_contrast": {
+    "mean_agreement_gain_over_always_call": 0.008746355685131196,
+    "dialogue_bootstrap_95_conditional_on_fits": [
+      -0.030305332964907433,
+      0.04687614552785924
+    ]
+  },
+  "non_identifiability_witness": {
+    "revealing": {
+      "ask": true,
+      "expected_net_utility": 0.9
+    },
+    "uninformative": {
+      "ask": false,
+      "expected_net_utility": 0.5
+    }
+  },
+  "estimated": "Agreement with the annotated first action on selected turns.",
+  "unidentified": "No recorded alternate clarifying answer, intervention utility, or VOI."
+}

@@ -1,0 +1,2 @@
+# The benchmark verifies the upstream SHA-256 before reading these fixtures.
+benchmarks/confetti_data/*.jsonl -text
