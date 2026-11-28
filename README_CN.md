@@ -76,6 +76,6 @@ python scripts/plot_pareto.py
 
 ## 论文与许可
 
-相关综述是 Chengyi Liang 的 *Formal models of understanding and semantic information: Construction, use, and communication*。配套的第二篇研究稿为 *What Carries from One Inference to the Next? Predictive Fit, Mechanism Tests, and Decision Accuracy across Four Behavioral Tasks*。第二篇的认知模型比较与本项目的工程基准使用各自的评估方法。[第一篇论文](https://doi.org/10.5281/zenodo.24460714)
+相关综述是 Chengyi Liang 的 *Formal models of understanding and semantic information: Construction, use, and communication*。配套的第二篇研究稿为 *What Carries from One Inference to the Next? Predictive Fit, Mechanism Tests, and Decision Accuracy across Four Behavioral Tasks*。第二篇的认知模型比较与本项目的工程基准使用各自的评估方法。[第一篇论文](https://doi.org/10.5281/zenodo.24460714) · [第二篇预印本](https://doi.org/10.5281/zenodo.24594966)
 
 原创软件采用 [MIT 许可](LICENSE)。随项目分发的 ConFETTI 数据沿用原作者的 [CC BY 4.0 许可](benchmarks/confetti_data/LICENSE)。

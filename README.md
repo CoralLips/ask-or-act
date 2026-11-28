@@ -76,6 +76,6 @@ For the Hawkins replay, put `allClicks.csv` and `allDrops.csv` from the [pinned 
 
 ## Research and licensing
 
-The related review is Chengyi Liang, *Formal models of understanding and semantic information: Construction, use, and communication*. The companion Paper 2 manuscript is *What Carries from One Inference to the Next? Predictive Fit, Mechanism Tests, and Decision Accuracy across Four Behavioral Tasks*. Its cognitive-model comparisons use a separate protocol from this engineering benchmark. [Paper 1](https://doi.org/10.5281/zenodo.24460714)
+The related review is Chengyi Liang, *Formal models of understanding and semantic information: Construction, use, and communication*. The companion Paper 2 manuscript is *What Carries from One Inference to the Next? Predictive Fit, Mechanism Tests, and Decision Accuracy across Four Behavioral Tasks*. Its cognitive-model comparisons use a separate protocol from this engineering benchmark. [Paper 1](https://doi.org/10.5281/zenodo.24460714) · [Paper 2 preprint](https://doi.org/10.5281/zenodo.24594966)
 
 The original software is distributed under the [MIT license](LICENSE). The bundled ConFETTI inputs retain their authors' [CC BY 4.0 license](benchmarks/confetti_data/LICENSE).
